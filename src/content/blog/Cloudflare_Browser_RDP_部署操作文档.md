@@ -1,3 +1,9 @@
+---
+title: 'Cloudflare Browser RDP 部署操作文档'
+description: 'Cloudflare 浏览器 RDP 的部署步骤记录'
+pubDate: 2026-12-16
+---
+
 # 使用 Cloudflare Tunnel + Access 实现 Windows 浏览器远程桌面（RDP）
 
 > 本文记录通过 Cloudflare Tunnel、Cloudflare Access 和 Browser-based
